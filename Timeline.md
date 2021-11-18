@@ -2,8 +2,6 @@
 
 <p>18-11:</p>
 
-18-11:
-
 --> Public repo aangemaakt op Github<br>
 Tijd: 2 min.<br>
 --> MAMP geïnstalleerd om een lokale omgeving te maken + problemen met Apache server opstarten opgelost<br>
